@@ -46,11 +46,12 @@ pixi run -e dev cp
   * `**/__pyacache__/`
 
 ## Code Style Guidelines
-- Python 3.9 required, type hints encouraged but not enforced
+- Python >=3.11 supported (pixi pins 3.14), type hints encouraged but not enforced
 - Use existing imports: numpy, scipy, scikit-image, matplotlib, wxPython
 - Follow module patterns in src/frontend/cellprofiler/modules/
 - Error handling: Use logging.Logger, avoid bare exceptions
 - No code comments unless explicitly requested
 - Naming: snake_case for functions/variables, PascalCase for classes
-- Use ruff for linting (available via pixi environment)
+- Lint and format with ruff, configured in `ruff.toml`: `pixi run lint` (add `--fix` to autofix) and `pixi run fmt`
+- Install the git pre-commit hooks once with `pixi run hooks`
 - Discouraged from using pip, uv, conda, mamba, etc; only pixi
